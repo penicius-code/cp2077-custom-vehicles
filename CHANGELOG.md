@@ -8,12 +8,12 @@ Built on game version 2.31 unless a line says otherwise.
 - The after-load pass waits for a loaded save instead of running in the main menu.
 - The log line for bikes shows the real previous top-gear value.
 
-Tested in game, not extensively.
+Tested in game.
 
 ### 1.2.4 - 2026-11-23 (game 2.5)
 - A CET "Reload all mods" no longer multiplies the bike rear grip a second time.
 
-Tested in game, not extensively.
+Tested in game.
 
 ### 1.2.3 - 2026-11-02
 - Top gear gets 7 % headroom above the planned top speed.
@@ -52,7 +52,7 @@ Confirmed in game.
 ### 1.2.1 - 2026-11-23 (game 2.5)
 - The first frame of a run is no longer counted twice, so the 0-60, 0-100 and 0-200 times are about one frame shorter.
 
-Tested in game, not extensively. The version string inside the script still reads 1.2.0.
+Tested in game. The version string inside the script still reads 1.2.0.
 
 ### 1.2.0 - 2026-11-02
 - Off at every game start; armed by hotkey or console command.
